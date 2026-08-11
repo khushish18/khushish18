@@ -32,49 +32,56 @@ I'm a B.Tech (IIOT) student at **Vivekananda Institute of Professional Studies �
 
 # Featured Projects
 
-## 🧠 Sahayak
+Sahayak — AI-Powered Episodic Memory Assistant
 
-AI-assisted episodic memory framework designed to support Alzheimer's patients through contextual understanding.
+An Edge AI-assisted memory system that captures visual context and converts multimodal observations into structured events.
 
-**Tech:** Python • YOLOv8 • FaceNet • CLIP
+**Tech:** Python • OpenCV • YOLOv8 • FaceNet • CLIP • ESP32
 
----
-
-## 🌐 JanSetu
-
-AI-powered public grievance intelligence platform for complaint analysis and prioritization.
-
-**Tech:** Python • NLP • Machine Learning
+- Implemented real-time object detection and recognition.
+- Built contextual object retrieval using edge hardware and cloud-assisted memory storage.
 
 ---
 
-## 🚗 SafeOpen *(Patent Accepted)*
+HerVeda — AI-Powered Women's Nutrition Assistant
 
-An intelligent vehicle safety system integrating AI concepts with embedded hardware to improve passenger safety.
+A cross-platform mobile application that uses **Google Gemini Vision** to analyze meal images and provide personalized nutritional recommendations.
 
-- Patent Accepted
-- Hardware + AI Project
-- Source code not publicly available
+**Tech:** React Native • Expo • TypeScript • Google Gemini API • Expo Router • Expo Image Picker
+
+- Implemented user onboarding and profile persistence.
+- Added AI-powered meal analysis and life-stage-specific nutritional guidance
+
+---
+
+SafeOpen — Intelligent Vehicle Safety System
+
+An intelligent vehicle safety prototype combining computer vision, sensors, embedded systems, and mobile control to prevent unsafe door-opening scenarios.
+
+**Tech:** Python • OpenCV • Arduino • ESP32 • Ultrasonic Sensors • Flutter
+
+- Achieved **94% detection accuracy** during prototype testing.
+- Integrated automated door control with a Flutter mobile application and manual override functionality.
+- **Patent Published**.
 
 ---
 
 # Current Focus
 
-- 📱 Building cross-platform mobile apps using React Native
-- ⚡ Learning Supabase
-- 🌱 Exploring Backend Development with Node.js & MongoDB
-- 🚀 Building projects to strengthen my software development portfolio
+- • Building cross-platform mobile apps using React Native
+- • Learning Supabase
+- • Exploring Backend Development with Node.js & MongoDB
+- • Building projects to strengthen my software development portfolio
 
 ---
 
 # Achievements
 
-🏅 National Finalist — Hack Vriksh Hackathon 2025
-
-📜 IBM SkillsBuild — Python 101 for Data Science
-
-🚗 Patent Accepted — SafeOpen
-
+- • Published patent — **SafeOpen: Intelligent Vehicle Safety System**
+- • **Best Innovation Award** — Web of Innovation Hackathon
+- • **National Finalist** — Hack Vriksh Hackathon 2025
+- • **Secretariat — Eonics Club, VSE&T**
+- • **120+ DSA problems solved on LeetCode**
 ---
 
 # Connect With Me
