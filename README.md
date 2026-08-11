@@ -1,35 +1,32 @@
 # Hi, I'm Khushi Sharma 👋
 
-🎓 B.Tech (IIOT) Student at Vivekananda Institute of Professional Studies – Technical Campus
+### Software Developer | Full-Stack & Mobile Development | AI Enthusiast
 
-💻 Software Developer | React Native | JavaScript | AI/ML Foundation
+I'm a B.Tech (IIOT) student at **Vivekananda Institute of Professional Studies — Technical Campus**, passionate about building practical software solutions that combine **Full-Stack Development, Mobile Applications, Artificial Intelligence, and Intelligent Systems**.
 
-🚀 Passionate about building real-world mobile applications while continuously exploring modern software development.
-
+Currently exploring backend development, cloud technologies, and scalable software engineering practices. :contentReference[oaicite:1]{index=1}
 ---
 
 # Tech Stack
 
-## Mobile Development
-React Native • Expo • JavaScript
+### Languages
+`JavaScript` `TypeScript` `Python` `C++`
 
-## Frontend
-HTML • CSS • Javascript
+### Frontend & Mobile
+`React.js` `Next.js` `React Native` `HTML/CSS` `Tailwind CSS`
 
-## Backend (Learning)
-Node.js • MongoDB • Supabase
+### Backend
+`Node.js` `Express.js` `REST APIs`
 
-## Programming Languages
-Python • C/C++ 
+### Databases
+`MongoDB` `Firebase`
 
-## AI/ML Foundation
-Machine Learning Fundamentals • Pandas • NumPy • Scikit-learn
+### Tools
+`Git` `GitHub` `Postman` `Vercel`
 
-## Core CS
-Data Structures & Algorithms • OOP • DBMS • Operating Systems
+### Core CS
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` :contentReference[oaicite:4]{index=4}
 
-## Tools
-Git • GitHub • VS Code
 
 ---
 
