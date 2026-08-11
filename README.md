@@ -4,7 +4,7 @@
 
 I'm a B.Tech (IIOT) student at **Vivekananda Institute of Professional Studies — Technical Campus**, passionate about building practical software solutions that combine **Full-Stack Development, Mobile Applications, Artificial Intelligence, and Intelligent Systems**.
 
-Currently exploring backend development, cloud technologies, and scalable software engineering practices. :contentReference[oaicite:1]{index=1}
+
 ---
 
 # Tech Stack
@@ -25,7 +25,7 @@ Currently exploring backend development, cloud technologies, and scalable softwa
 `Git` `GitHub` `Postman` `Vercel`
 
 ### Core CS
-`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` :contentReference[oaicite:4]{index=4}
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` 
 
 
 ---
