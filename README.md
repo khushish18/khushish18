@@ -19,7 +19,7 @@ I'm a B.Tech (IIOT) student at **Vivekananda Institute of Professional Studies â
 `Node.js` `Express.js` `REST APIs`
 
 ### Databases
-`MongoDB` `Firebase`
+`MongoDB` `Firebase` 'supabase'
 
 ### Tools
 `Git` `GitHub` `Postman` `Vercel`
