@@ -1,73 +1,80 @@
-I am attaching my resume. Use it as the source of truth and generate a clean, modern and professional GitHub Profile README.md for me.
+# KHUSHI SHARMA
 
-GitHub username: khushish18
+**Full-Stack Developer | AI/ML Enthusiast**
 
-### Design Direction
-Create a minimal, premium developer profile inspired by high-quality GitHub profiles.
+Building practical web applications and intelligent systems with a focus on clean engineering and thoughtful problem-solving.
 
-- Clean dark aesthetic with subtle blue/purple accents.
-- Professional typography and balanced spacing.
-- Minimal badges and technology icons.
-- No excessive emojis, animations, banners or decorative elements.
-- Keep the entire README concise and easy to scan.
-- Avoid long descriptions and generic motivational statements.
+---
 
-### Include ONLY These Sections
+## Tech Stack
 
-**1. Header**
-- KHUSHI SHARMA
-- Full-Stack Developer | AI/ML Enthusiast
-- One short, meaningful introduction (maximum 2 lines).
+**Languages**
 
-**2. Tech Stack**
-Display my verified technologies from the attached resume using compact skillicons.dev icons or clean badges.
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python)
+![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c)
+![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus)
 
-Group them into:
-- Languages
-- Frontend & Backend
-- AI/ML & Computer Vision
-- Databases
+**Frontend & Backend**
 
-**3. Selected Projects**
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=next.js)
+![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-0D1117?style=flat-square&logo=express)
 
-Show only these projects as compact, well-designed entries:
+**AI/ML & Computer Vision**
 
-- Sahayak – Camera-Assisted Memory Companion
-  https://github.com/devlopingandroid/Sahayak
+![YOLOv8](https://img.shields.io/badge/YOLOv8-0D1117?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv)
+![Gemini API](https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&logo=googlegemini)
 
-- Luma – Adaptive Cognitive Practice Platform
-  https://github.com/khushish18/Luma
-  https://luma-virid-nine.vercel.app/
+**Databases**
 
-- SafeOpen – Intelligent Vehicle Safety System
-  Mention its published patent.
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb)
+![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite)
 
-For each project, write only one concise description and show its relevant technology stack. Do not invent links or details.
+---
 
-**4. Achievements**
-Mention only:
-- Published Patent – SafeOpen
-- Second Prize – HackShift, IIIT Delhi
-- Best Innovation Award – Web of Innovation Hackathon
-- National Finalist – Hack Vriksh 2025
+## Selected Projects
 
-**5. Contact**
-Use compact clickable icons for LinkedIn, Portfolio, LeetCode and Email.
+**[Sahayak — Camera-Assisted Memory Companion](https://github.com/devlopingandroid/Sahayak)**
 
-LinkedIn: https://www.linkedin.com/in/khushish18/
-Portfolio: https://khushi-sharma-portfolio-jet.vercel.app/
-LeetCode: https://leetcode.com/u/khushish18/
-Email: khushisharma061205@gmail.com
+A camera-assisted memory companion combining object recognition and conversational assistance.
 
-### Strict Instructions
-- Keep the README short. It should take less than a minute to scan.
-- Do not add GitHub statistics, contribution graphs, streak cards, visitor counters, follower counts, or unnecessary widgets.
-- Do not add separate education, experience, hobbies, goals or personal story sections.
-- Do not repeat information across sections.
-- Do not use large banners or excessive badges.
-- Do not add fake metrics or unverified information.
-- Do not add a concluding paragraph or extra sections.
-- Generate valid GitHub-flavored Markdown.
-- Make the final output directly copy-paste ready for README.md.
+`React.js` · `Flask` · `YOLOv8` · `OpenCV` · `SQLite` · `Gemini API`
 
-Return ONLY the complete README.md source inside one Markdown code block. No explanation.
+**[Luma — Adaptive Cognitive Practice Platform](https://github.com/khushish18/Luma)** · [Live Demo](https://luma-virid-nine.vercel.app/)
+
+A cognitive practice platform featuring adaptive games, progress tracking and caregiver analytics.
+
+`React.js` · `Vite` · `Tailwind CSS` · `Firebase` · `Cloud Firestore` · `Chart.js` · `jsPDF` · `Vitest`
+
+**SafeOpen — Intelligent Vehicle Safety System**
+
+An intelligent vehicle safety and control system with a **published patent**.
+
+`Python` · `OpenCV` · `Arduino` · `ESP32` · `Ultrasonic Sensors` · `Flutter`
+
+---
+
+## Achievements
+
+- **Published Patent** — SafeOpen
+- **Second Prize** — HackShift, IIIT Delhi
+- **Best Innovation Award** — Web of Innovation Hackathon
+- **National Finalist** — Hack Vriksh 2025
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/khushish18/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel)](https://khushi-sharma-portfolio-jet.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode)](https://leetcode.com/u/khushish18/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail)](mailto:khushisharma061205@gmail.com)
