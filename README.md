@@ -1,80 +1,89 @@
+<div align="center">
+
 # KHUSHI SHARMA
 
-**Full-Stack Developer | AI/ML Enthusiast**
+### Full-Stack Developer · AI/ML Enthusiast
 
-Building practical web applications and intelligent systems with a focus on clean engineering and thoughtful problem-solving.
+Creating intelligent applications that bring together thoughtful design, modern web technologies, and real-world problem solving.
+
+[LinkedIn](https://www.linkedin.com/in/khushish18/) · [Portfolio](https://khushi-sharma-portfolio-jet.vercel.app/) · [LeetCode](https://leetcode.com/u/khushish18/)
+
+</div>
 
 ---
 
-## Tech Stack
+## TECH STACK
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python)
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c)
-![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,c,cpp&theme=dark" alt="JavaScript, TypeScript, Python, C and C++" />
+</p>
 
 **Frontend & Backend**
 
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=next.js)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs)
-![Express.js](https://img.shields.io/badge/Express.js-0D1117?style=flat-square&logo=express)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,express&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind CSS, Node.js and Express" />
+</p>
 
 **AI/ML & Computer Vision**
 
-![YOLOv8](https://img.shields.io/badge/YOLOv8-0D1117?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv)
-![Gemini API](https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&logo=googlegemini)
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv,flask&theme=dark" alt="OpenCV and Flask" />
+  <img src="https://img.shields.io/badge/YOLOv8-18181B?style=flat-square" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/Gemini_API-18181B?style=flat-square" alt="Gemini API" />
+</p>
 
 **Databases**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb)
-![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase)
-![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite)
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,sqlite&theme=dark" alt="MongoDB, Firebase and SQLite" />
+</p>
 
 ---
 
-## Selected Projects
+## SELECTED PROJECTS
 
-**[Sahayak — Camera-Assisted Memory Companion](https://github.com/devlopingandroid/Sahayak)**
+### [01 · Sahayak — Camera-Assisted Memory Companion](https://github.com/devlopingandroid/Sahayak)
 
-A camera-assisted memory companion combining object recognition and conversational assistance.
+A camera-assisted companion combining computer vision and conversational AI to support memory and everyday assistance.
 
-`React.js` · `Flask` · `YOLOv8` · `OpenCV` · `SQLite` · `Gemini API`
+`React.js` `Flask` `YOLOv8` `OpenCV` `SQLite` `Gemini API`
 
-**[Luma — Adaptive Cognitive Practice Platform](https://github.com/khushish18/Luma)** · [Live Demo](https://luma-virid-nine.vercel.app/)
+### [02 · Luma — Adaptive Cognitive Practice Platform](https://github.com/khushish18/Luma)
 
-A cognitive practice platform featuring adaptive games, progress tracking and caregiver analytics.
+An adaptive cognitive practice platform with interactive games, personalized progression, progress analytics, and caregiver reports.
 
-`React.js` · `Vite` · `Tailwind CSS` · `Firebase` · `Cloud Firestore` · `Chart.js` · `jsPDF` · `Vitest`
+`React.js` `Vite` `Tailwind CSS` `Firebase` `Cloud Firestore` `Chart.js` `jsPDF` `Vitest`
 
-**SafeOpen — Intelligent Vehicle Safety System**
+[↗ Live Demo](https://luma-virid-nine.vercel.app/)
 
-An intelligent vehicle safety and control system with a **published patent**.
+### 03 · SafeOpen — Intelligent Vehicle Safety System
 
-`Python` · `OpenCV` · `Arduino` · `ESP32` · `Ultrasonic Sensors` · `Flutter`
+An intelligent vehicle safety system integrating computer vision and embedded hardware. **Published Patent.**
 
----
-
-## Achievements
-
-- **Published Patent** — SafeOpen
-- **Second Prize** — HackShift, IIIT Delhi
-- **Best Innovation Award** — Web of Innovation Hackathon
-- **National Finalist** — Hack Vriksh 2025
+`Python` `OpenCV` `Arduino` `ESP32` `Ultrasonic Sensors` `Flutter`
 
 ---
 
-## Contact
+## ACHIEVEMENTS
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/khushish18/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel)](https://khushi-sharma-portfolio-jet.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode)](https://leetcode.com/u/khushish18/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail)](mailto:khushisharma061205@gmail.com)
+| Recognition | Achievement |
+|:--|:--|
+| **Published Patent** | SafeOpen |
+| **Second Prize** | HackShift · IIIT Delhi |
+| **Best Innovation Award** | Web of Innovation Hackathon |
+| **National Finalist** | Hack Vriksh 2025 |
+
+---
+
+## LET'S CONNECT
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushish18/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://khushi-sharma-portfolio-jet.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/khushish18/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:khushisharma061205@gmail.com)
+
+</div>
